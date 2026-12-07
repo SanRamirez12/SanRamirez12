@@ -1,0 +1,15 @@
+# Source material (reference only, never committed)
+assets/raw/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tooling
+node_modules/
+
+# Local previews / screenshots
+preview/
+previews/
+screenshots/

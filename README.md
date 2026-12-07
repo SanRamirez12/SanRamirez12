@@ -2,9 +2,11 @@
      README de perfil — SanRamirez12/SanRamirez12
      Concepto: "PLAYER 1 / character select" estilo PS2
      Paleta:   fondo #0B0F1A · azul PS2 #3B6CFF · glow #9BD1FF · ámbar #F2B544
-     Assets que faltan (los genera Claude Code):
-       assets/banner.svg     -> banner animado con el personaje
+     Assets:
+       assets/banner.svg     -> banner animado con el personaje (autocontenido, sin JS ni fuentes externas)
        assets/character.png  -> personaje PS2 recortado (fondo transparente)
+       assets/avatar.png     -> foto de perfil 460x460 (se sube a mano en GitHub)
+     Las fuentes originales (assets/raw/) no se versionan: ver .gitignore
      ============================================================ -->
 
 <p align="center">
