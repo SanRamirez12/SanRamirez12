@@ -36,20 +36,9 @@ level:     B.Sc. Physics (UCR) · Systems Engineering (ULatina, 2027)
 current_quest:
   - IT & Software Development Intern @ COVESA
   - Co-founder & developer @ Flowen (AI customer service on WhatsApp)
+published: 2nd author, Astronomy & Astrophysics 710, A74 (2026)
 languages: [Español (native), English (B2–C1), Português (basic)]
 ```
-
-### `> STATS`
-
-| Skill tree | Level | Loot (evidence) |
-|---|---|---|
-| 🐍 Python · pandas · NumPy | ★★★ | Gamma-ray classifier, Finance ETL |
-| 🗄️ SQL · PostgreSQL · SQL Server | ★★☆ | dbt models with window functions, relational DB projects |
-| 🧠 TensorFlow/Keras · scikit-learn · Optuna | ★★☆ | MLP published in A&A (87.8% test accuracy) |
-| 🔁 dbt · GitHub Actions · Streamlit | ★★☆ | Automated ELT pipeline + dashboard |
-| 🐳 Docker · Linux · Vagrant | ★★☆ | Containerized hospital infra (WordPress, Mattermost) |
-| 📊 Tableau | ★★☆ | Interactive sales dashboard with forecasting |
-| 📱 Kotlin · C# / ASP.NET MVC | ★☆☆ | Android logistics app, full-stack web system |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,postgres,docker,linux,githubactions,kotlin,cs,dotnet,git,latex&theme=dark" />
@@ -64,22 +53,10 @@ languages: [Español (native), English (B2–C1), Português (basic)]
 | [**AeropostApp**](https://github.com/SanRamirez12/ProgramacionMovil-Progra5/tree/main/ProyectoAeropostV2.0) | Offline-first Android logistics app: tracking, invoicing, BCCR exchange rate via SOAP | Kotlin · Compose · Room · MVVM |
 | [**Enterprise network design**](https://github.com/SanRamirez12/CursosRedes) | VLANs, OSPF/BGP, ACLs for a multi-department company | Cisco Packet Tracer |
 
-### `> ACHIEVEMENTS UNLOCKED`
-
-- 🏆 2nd author — *GeV emission in the region of Vela*, **Astronomy & Astrophysics** 710, A74 (2026)
-- 🎓 Machine Learning Specialization — DeepLearning.AI / Stanford
-- 🧱 Databricks Fundamentals accreditation
-- 🔭 1,300+ people reached through astronomy outreach (UCR Planetarium)
-
 ### `> NEXT LEVEL`
 
 `AWS Cloud Practitioner` · `Retail data warehouse + Power BI` · `Airflow`
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SanRamirez12&show_icons=true&hide_border=true&bg_color=0B0F1A&title_color=F2B544&icon_color=3B6CFF&text_color=9BD1FF" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanRamirez12&layout=compact&hide_border=true&bg_color=0B0F1A&title_color=F2B544&text_color=9BD1FF" height="150" />
-</p>
 
 <p align="center"><sub>PRESS START TO CONNECT ▶</sub></p>
