@@ -51,7 +51,7 @@ languages: [Español (native), English (B2–C1), Português (basic)]
 | Project | What it does | Stack |
 |---|---|---|
 | [**Finance ETL Pipeline**](https://github.com/SanRamirez12/HomeLabsRepository) | Daily stock ELT into cloud Postgres, idempotent upserts, dbt marts with 12 data tests | Python · SQLAlchemy · dbt · GitHub Actions · Streamlit |
-| **Gamma-ray source classifier** | MLP for 3,064 Fermi-LAT sources, tuned with Optuna (411 trials); results co-authored in *A&A 710, A74* | TensorFlow/Keras · Optuna · SMOTENC |
+| [**Gamma-ray source classifier**](https://github.com/SanRamirez12/Proyecto-Investigacion-Cientifica-Fisica) | MLP for 3,064 Fermi-LAT sources, tuned with Optuna (411 trials); results co-authored in *A&A 710, A74* | TensorFlow/Keras · Optuna · SMOTENC |
 | [**AeropostApp**](https://github.com/SanRamirez12/ProgramacionMovil-Progra5/tree/main/ProyectoAeropostV2.0) | Offline-first Android logistics app: tracking, invoicing, BCCR exchange rate via SOAP | Kotlin · Compose · Room · MVVM |
 | [**Enterprise network design**](https://github.com/SanRamirez12/CursosRedes) | VLANs, OSPF/BGP, ACLs for a multi-department company | Cisco Packet Tracer |
 
