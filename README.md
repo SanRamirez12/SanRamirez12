@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/santiagoramírez-791147258"><img src="https://img.shields.io/badge/-LinkedIn-3B6CFF?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/santiago-ramirez-elizondo-791147258"><img src="https://img.shields.io/badge/-LinkedIn-3B6CFF?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:sanramel1205@gmail.com"><img src="https://img.shields.io/badge/-Email-0B0F1A?style=flat-square&logo=gmail&logoColor=F2B544" /></a>
   <a href="https://doi.org/10.1051/0004-6361/202557331"><img src="https://img.shields.io/badge/-A%26A%20paper%20(2026)-0B0F1A?style=flat-square&logo=doi&logoColor=9BD1FF" /></a>
   <a href="https://github.com/SanRamirez12/HomeLabsRepository"><img src="https://img.shields.io/badge/-HomeLabs%20portfolio-0B0F1A?style=flat-square&logo=github&logoColor=white" /></a>
